@@ -1,0 +1,4 @@
+__pycache__/
+*.keras
+spy_us.csv
+archive/
